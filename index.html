@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Activity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>GitHub Activity Dashboard</h1>
+        
+        <div class="search-box">
+            <input type="text" id="username" placeholder="Enter GitHub username..." autocomplete="off">
+            <button onclick="fetchUser()">Search</button>
+        </div>
+
+        <div id="loading" class="loading hidden">⏳ Loading...</div>
+        <div id="error" class="error hidden"></div>
+        <div id="result" class="result hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
